@@ -1,0 +1,154 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "AppCore/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/AppCore.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AppCore.dll": {}
+        }
+      },
+      "MiniTestFramework/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/MiniTestFramework.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/MiniTestFramework.dll": {}
+        }
+      },
+      "ThreadOrchestrator/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/ThreadOrchestrator.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ThreadOrchestrator.dll": {}
+        }
+      },
+      "VerificationSuite/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "AppCore": "1.0.0",
+          "MiniTestFramework": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/VerificationSuite.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/VerificationSuite.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AppCore/1.0.0": {
+      "type": "project",
+      "path": "../AppCore/AppCore.csproj",
+      "msbuildProject": "../AppCore/AppCore.csproj"
+    },
+    "MiniTestFramework/1.0.0": {
+      "type": "project",
+      "path": "../MiniTestFramework/MiniTestFramework.csproj",
+      "msbuildProject": "../MiniTestFramework/MiniTestFramework.csproj"
+    },
+    "ThreadOrchestrator/1.0.0": {
+      "type": "project",
+      "path": "../ThreadOrchestrator/ThreadOrchestrator.csproj",
+      "msbuildProject": "../ThreadOrchestrator/ThreadOrchestrator.csproj"
+    },
+    "VerificationSuite/1.0.0": {
+      "type": "project",
+      "path": "../VerificationSuite/VerificationSuite.csproj",
+      "msbuildProject": "../VerificationSuite/VerificationSuite.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "MiniTestFramework >= 1.0.0",
+      "ThreadOrchestrator >= 1.0.0",
+      "VerificationSuite >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Asus\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Asus\\Desktop\\Lab4\\StressHarness\\StressHarness.csproj",
+      "projectName": "StressHarness",
+      "projectPath": "C:\\Users\\Asus\\Desktop\\Lab4\\StressHarness\\StressHarness.csproj",
+      "packagesPath": "C:\\Users\\Asus\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Asus\\Desktop\\Lab4\\StressHarness\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\Asus\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\Asus\\Desktop\\Lab4\\MiniTestFramework\\MiniTestFramework.csproj": {
+              "projectPath": "C:\\Users\\Asus\\Desktop\\Lab4\\MiniTestFramework\\MiniTestFramework.csproj"
+            },
+            "C:\\Users\\Asus\\Desktop\\Lab4\\ThreadOrchestrator\\ThreadOrchestrator.csproj": {
+              "projectPath": "C:\\Users\\Asus\\Desktop\\Lab4\\ThreadOrchestrator\\ThreadOrchestrator.csproj"
+            },
+            "C:\\Users\\Asus\\Desktop\\Lab4\\VerificationSuite\\VerificationSuite.csproj": {
+              "projectPath": "C:\\Users\\Asus\\Desktop\\Lab4\\VerificationSuite\\VerificationSuite.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

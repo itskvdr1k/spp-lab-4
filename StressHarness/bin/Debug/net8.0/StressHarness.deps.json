@@ -1,0 +1,84 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "StressHarness/1.0.0": {
+        "dependencies": {
+          "MiniTestFramework": "1.0.0",
+          "ThreadOrchestrator": "1.0.0",
+          "VerificationSuite": "1.0.0"
+        },
+        "runtime": {
+          "StressHarness.dll": {}
+        }
+      },
+      "AppCore/1.0.0": {
+        "runtime": {
+          "AppCore.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "MiniTestFramework/1.0.0": {
+        "runtime": {
+          "MiniTestFramework.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ThreadOrchestrator/1.0.0": {
+        "runtime": {
+          "ThreadOrchestrator.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "VerificationSuite/1.0.0": {
+        "dependencies": {
+          "AppCore": "1.0.0",
+          "MiniTestFramework": "1.0.0"
+        },
+        "runtime": {
+          "VerificationSuite.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "StressHarness/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AppCore/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MiniTestFramework/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ThreadOrchestrator/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "VerificationSuite/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

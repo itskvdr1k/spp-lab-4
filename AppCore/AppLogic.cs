@@ -1,0 +1,1 @@
+namespace AppCore { public class AppLogic { public int Sum(int a,int b)=>a+b; } }
